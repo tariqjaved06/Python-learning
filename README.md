@@ -1,13 +1,19 @@
-# Python Journey 🐍🚀
+<div align="center">
 
-A personal Python learning repository documenting my journey from programming fundamentals toward advanced Python and AI/ML.
+# Python Learning
 
-I am studying **BS Electronics & Computing** at **COMSATS University Islamabad**.
+Short Python exercises organized by language concept.
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=flat&logo=visualstudiocode&logoColor=white)
+<sub>Python · Programming fundamentals</sub>
 
----
+</div>
+
+## At a glance
+
+| Area | Details |
+| --- | --- |
+| Start here | Review [basics](basics/) and [conditionals](conditionals/). |
+| Build on it | Practice [functions](functions/), [lists](lists/), and [list comprehensions](list_comprehensions/). |
 
 ## About This Repository
 
